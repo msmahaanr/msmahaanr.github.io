@@ -11,15 +11,6 @@ author_profile: true
   <strong style="color: #0076df;">Bridging quantum mechanics and materials science</strong> to understand and design next-generation organic electronics and spintronics. Please explore the <a href="/research/" style="color: #0076df; text-decoration: none; border-bottom: 1px solid #0076df;">Research section</a> for detailed descriptions of the researches.
 </p>
 
-<!-- TERMINAL SECTION -->
-<div style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #e2e8f0; font-family: 'Courier New', Courier, monospace; padding: 25px; border-radius: 10px; margin-bottom: 40px; box-shadow: 0 10px 25px rgba(0,0,0,0.2);">
-  <div style="color: #94a3b8; font-size: 0.9em; margin-bottom: 15px; letter-spacing: 1px;">// EXECUTING COMPUTATIONAL WORKFLOW //</div>
-  <div style="font-size: 1.1em; margin-bottom: 8px;"><span style="color: #34d399;">></span> INITIALIZING EXCITED-STATE CALCULATIONS...</div>
-  <div style="font-size: 1.1em; margin-bottom: 8px;"><span style="color: #34d399;">></span> Methods: DFT | TD-DFT | QM/MM</div>
-  <div style="font-size: 1.1em; margin-bottom: 8px;"><span style="color: #34d399;">></span> Focus: TADF | IST | CPL | RTP</div>
-  <div style="font-size: 1.1em; color: #60a5fa; font-weight: bold;">> Status: Ready to explore photophysical mechanisms.</div>
-</div>
-
 <!-- ROTATING PUBLICATION IMAGES (4-SECOND INTERVAL) WITH CORRESPONDING CITATIONS -->
 <div style="width: 100%; height: 420px; background: #f8fafc; border-radius: 12px; overflow: hidden; margin-bottom: 40px; position: relative; border: 1px solid #e2e8f0; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
   
