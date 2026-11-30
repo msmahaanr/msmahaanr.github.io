@@ -1,9 +1,11 @@
+{% raw %}
 <style>
   .author__name { font-size: 1.6em !important; }
   .author__bio { font-size: 1.1em !important; }
   .author__urls { font-size: 1.1em !important; }
   .author__urls i { font-size: 1.3em !important; }
 </style>
+{% endraw %}
 
 {% if site.author.avatar %}
   <div class="author__avatar">
@@ -19,7 +21,6 @@
 </div>
 
 <div class="author__urls-wrapper">
-  <button class="btn btn--inverse">{{ site.data.ui-text[site.locale].follow_label | default: "Follow" }}</button>
   <ul class="author__urls social-icons">
     {% if site.author.googlescholar %}
       <li><a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a></li>
