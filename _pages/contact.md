@@ -14,28 +14,37 @@ author_profile: false
     box-shadow: 0 10px 30px rgba(0,0,0,0.2);
     margin-top: 30px;
     color: white;
+    align-items: stretch; /* Ensures both sides are the same height */
   }
   
   .contact-left {
     flex: 1;
-    padding: 50px;
+    padding: 40px 40px 30px 40px; /* Adjusted padding to reduce length */
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-start; /* Aligns content to the top */
   }
   
   .contact-left h2 {
     color: white;
     font-size: 2.2em;
+    margin-top: 0;
     margin-bottom: 20px;
     line-height: 1.2;
   }
   
   .contact-left p {
     color: #cbd5e1;
-    font-size: 1.1em;
+    font-size: 1.05em;
     line-height: 1.6;
-    margin-bottom: 30px;
+    margin-bottom: 20px;
+  }
+  
+  .contact-info {
+    display: flex;
+    flex-direction: column;
+    margin-top: auto; /* Pushes the links to the bottom */
+    padding-bottom: 10px;
   }
   
   .contact-info a {
@@ -48,6 +57,10 @@ author_profile: false
     transition: color 0.3s;
   }
   
+  .contact-info a:last-child {
+    margin-bottom: 0;
+  }
+  
   .contact-info a:hover {
     color: #60a5fa;
   }
@@ -57,6 +70,8 @@ author_profile: false
     background-color: white;
     padding: 40px;
     color: #333;
+    display: flex;
+    flex-direction: column;
   }
   
   .form-group {
@@ -107,6 +122,7 @@ author_profile: false
     cursor: pointer;
     width: 100%;
     transition: background-color 0.3s;
+    margin-top: 10px;
   }
   
   .submit-btn:hover {
@@ -116,14 +132,16 @@ author_profile: false
   @media (max-width: 768px) {
     .contact-container { flex-direction: column; }
     .form-row { flex-direction: column; gap: 0; }
+    .contact-info { margin-top: 30px; }
   }
 </style>
 
 <div class="contact-container">
   
   <div class="contact-left">
-    <h2>Let's iterate on new ideas.</h2>
+    <h2>Let's iterate<br>on new ideas.</h2>
     <p>Whether you are exploring novel functional materials, or developing ML-guided molecular design protocols, I am always open to discussing exciting science and potential collaborations.</p>
+    
     <div class="contact-info">
       <a href="mailto:msmahaanr333@gmail.com">📧 msmahaanr333@gmail.com</a>
       <a href="https://www.linkedin.com/in/mahaan-r-50b6a8216" target="_blank">💼 LinkedIn</a>
@@ -131,7 +149,7 @@ author_profile: false
   </div>
 
   <div class="contact-right">
-    <form action="https://formspree.io/f/mdegrork" method="POST">
+    <form action="https://formspree.io/f/mdegrork" method="POST" style="display: flex; flex-direction: column; height: 100%;">
       
       <div class="form-row">
         <div class="form-group">
@@ -140,7 +158,7 @@ author_profile: false
         </div>
         <div class="form-group">
           <label>Organization</label>
-          <input type="text" name="organization" placeholder="Your institution or company">
+          <input type="text" name="organization" placeholder="Your institution">
         </div>
       </div>
 
@@ -154,7 +172,7 @@ author_profile: false
         <textarea name="message" rows="5" placeholder="Proposed collaboration, a question about our recent paper, or just to say hello..." required></textarea>
       </div>
 
-      <button type="submit" class="submit-btn">Send Message</button>
+      <button type="submit" class="submit-btn" style="margin-top: auto;">Send Message</button>
       
     </form>
   </div>
