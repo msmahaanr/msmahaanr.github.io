@@ -60,7 +60,7 @@ Computational chemistry, excited-state electronic structure, photochemistry, and
 <div class="timeline-item">
   <div class="timeline-date">12.05.2025 – Present</div>
   <div class="timeline-title">Postdoctoral Researcher</div>
-  <div class="timeline-subtitle">Chinese University of Hong Kong, Shenzhen, China (<a href="https://www.shuaigroup.net/" target="_blank">Prof. Zhigang Shuai</a>)</div>
+  <div class="timeline-subtitle">The Chinese University of Hong Kong, Shenzhen, China (<a href="https://www.shuaigroup.net/" target="_blank">Prof. Zhigang Shuai</a>)</div>
   <p>Developing cost-effective computational protocols to design novel inverted singlet-triplet emitters; design of circularly polarized MR-TADF emitters with high dissymmetry factors.</p>
 </div>
 
