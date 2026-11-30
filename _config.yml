@@ -22,7 +22,7 @@ repository               : "msmahaanr/msmahaanr.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.jpeg"
+  avatar           : "/images/profile.jpeg"
   name             : "Ramalingam Mahaan"
   pronouns         : # example: "she/her"  
   bio              : "Postdoctoral Researcher at CUHKSZ"
