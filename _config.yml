@@ -359,7 +359,5 @@ compress_html:
   comments: ["<!-- ", " -->"]
   ignore:
     envs: development
-
-# Custom CSS to hide the footer
 head_scripts:
-  - <style>.page__footer { display: none !important; }</style>
+  - <style>.page__footer { display: none !important; } .author__name { font-size: 1.6em !important; } .author__bio { font-size: 1.1em !important; } .author__urls { font-size: 1.1em !important; } .author__urls i { font-size: 1.3em !important; }</style>
