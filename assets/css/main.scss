@@ -37,21 +37,4 @@
     "layout/archive",
     "layout/sidebar"
 ;
-/* Hide the footer completely */
-.page__footer {
-  display: none !important;
-}
 
-/* Increase font sizes on the sidebar */
-.author__name {
-  font-size: 1.6em !important;
-}
-.author__bio {
-  font-size: 1.1em !important;
-}
-.author__urls {
-  font-size: 1.1em !important;
-}
-.author__urls i {
-  font-size: 1.3em !important;
-}
