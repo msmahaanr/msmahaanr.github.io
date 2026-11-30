@@ -30,7 +30,7 @@ author:
   location         : ##
   employer         : ##
   uri              : # URL
-  email            : "msmahaanr333@gmail.com" 
+  # email            : "msmahaanr333@gmail.com" 
 
   # Academic websites
   academia         : # URL
@@ -41,7 +41,7 @@ author:
   orcid            : "https://orcid.org/0000-0002-7722-3515"
   semantic         : # URL
   ssrn             : # URL
-  researchgate     : # URL
+  researchgate     : "https://www.researchgate.net/profile/Ramalingam-Mahaan?ev=hdr_xprf"
   scopus           : # URL
   zotero           : # URL
 
@@ -64,7 +64,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "mahaan-r-50b6a8216"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -331,8 +331,8 @@ whitelist:
 #  - Archive page should exist at path when using Liquid method or you can
 #    expect broken links (especially with breadcrumbs enabled)
 #  - <base_path>/tags/my-awesome-tag/index.html ~> path: /tags/
-#  - <base_path/categories/my-awesome-category/index.html ~> path: /categories/
-#  - <base_path/my-awesome-category/index.html ~> path: /
+#  - <base_path>/categories/my-awesome-category/index.html ~> path: /categories/
+#  - <base_path>/my-awesome-category/index.html ~> path: /
 category_archive:
   type: liquid
   path: /categories/
