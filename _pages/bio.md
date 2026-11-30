@@ -35,6 +35,8 @@ author_profile: false
   .timeline-date { font-weight: bold; color: #0076df; font-size: 0.9em; }
   .timeline-title { font-weight: bold; font-size: 1.1em; margin-top: 2px; }
   .timeline-subtitle { font-style: italic; color: #555; margin-bottom: 5px; }
+  .timeline-subtitle a { color: #0076df; text-decoration: none; }
+  .timeline-subtitle a:hover { text-decoration: underline; }
   
   .activity-item { margin-bottom: 12px; }
   .activity-type { background: #0076df; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; font-weight: bold; margin-right: 5px; }
@@ -58,14 +60,14 @@ Computational chemistry, excited-state electronic structure, photochemistry, and
 <div class="timeline-item">
   <div class="timeline-date">12.05.2025 – Present</div>
   <div class="timeline-title">Postdoctoral Researcher</div>
-  <div class="timeline-subtitle">Chinese University of Hong Kong, Shenzhen, China (Prof. Zhigang Shuai)</div>
+  <div class="timeline-subtitle">Chinese University of Hong Kong, Shenzhen, China (<a href="https://www.shuaigroup.net/" target="_blank">Prof. Zhigang Shuai</a>)</div>
   <p>Developing cost-effective computational protocols to design novel inverted singlet-triplet emitters; design of circularly polarized MR-TADF emitters with high dissymmetry factors.</p>
 </div>
 
 <div class="timeline-item">
   <div class="timeline-date">01.06.2021 – 10.01.2025</div>
   <div class="timeline-title">PhD Student in Chemical Science</div>
-  <div class="timeline-subtitle">SRM Institute of Science and Technology, Chennai, India (Prof. Aruljothy John Bosco)</div>
+  <div class="timeline-subtitle">SRM Institute of Science and Technology, Chennai, India (<a href="https://www.srmist.edu.in/faculty/dr-a-john-bosco/" target="_blank">Prof. Aruljothy John Bosco</a>)</div>
   <p>Employed DFT and QM/MM modeling to design multifunctional OLED materials, focusing on TADF, hot-exciton, and RTP emitters.</p>
 </div>
 
@@ -76,7 +78,7 @@ Computational chemistry, excited-state electronic structure, photochemistry, and
   <div class="timeline-title">PhD in Chemical Science</div>
   <div class="timeline-subtitle">SRM Institute of Science and Technology, India</div>
   <p><strong>Thesis:</strong> Computational design of multifunctional materials for OLEDs<br>
-  <strong>Supervisor:</strong> Prof. Aruljothy John Bosco</p>
+  <strong>Supervisor:</strong> <a href="https://www.srmist.edu.in/faculty/dr-a-john-bosco/" target="_blank">Prof. Aruljothy John Bosco</a></p>
 </div>
 
 <div class="timeline-item">
@@ -84,7 +86,7 @@ Computational chemistry, excited-state electronic structure, photochemistry, and
   <div class="timeline-title">Master Degree in Chemistry</div>
   <div class="timeline-subtitle">Pachaiyappas College, Tamil Nadu, India</div>
   <p><strong>Thesis:</strong> Microplastic fibres in domestic effluents "A Pilot Study"<br>
-  <strong>Professor:</strong> Prof. Venkataraman Sivasankar</p>
+  <strong>Professor:</strong> <a href="https://scholar.google.com/citations?user=6tlLUTYAAAAJ&hl=en" target="_blank">Prof. Venkataraman Sivasankar</a></p>
 </div>
 
 <div class="timeline-item">
@@ -92,7 +94,7 @@ Computational chemistry, excited-state electronic structure, photochemistry, and
   <div class="timeline-title">Bachelor Degree in Chemistry</div>
   <div class="timeline-subtitle">Presidency College, Tamil Nadu, India</div>
   <p><strong>Thesis:</strong> Investigation into the synthesis and characterisation of specific copolyesters<br>
-  <strong>Professor:</strong> Prof. Viswanathan Jaisankar</p>
+  <strong>Professor:</strong> <a href="https://scholar.google.com/citations?user=bDEB4oYAAAAJ&hl=en" target="_blank">Prof. Viswanathan Jaisankar</a></p>
 </div>
 
 <div class="section-title">Dissemination Activities</div>
