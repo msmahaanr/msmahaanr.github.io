@@ -35,7 +35,7 @@ author_profile: false
   .timeline-date { font-weight: bold; color: #0076df; font-size: 0.9em; }
   .timeline-title { font-weight: bold; font-size: 1.1em; margin-top: 2px; }
   .timeline-subtitle { font-style: italic; color: #555; margin-bottom: 5px; }
-  .timeline-subtitle a { color: #0076df; text-decoration: none; }
+  .timeline-subtitle a { color: #0076df; text-decoration: none; font-weight: bold; font-style: normal; }
   .timeline-subtitle a:hover { text-decoration: underline; }
   
   .activity-item { margin-bottom: 12px; }
@@ -47,7 +47,7 @@ author_profile: false
   <p><strong>Born:</strong> 18 September 1998, Tamil Nadu, India</p>
   <p><strong>Nationality:</strong> Indian</p>
   <p><strong>Email:</strong> <a href="mailto:msmahaanr333@gmail.com">msmahaanr333@gmail.com</a> | <a href="mailto:mahaanr@cuhk.edu.cn">mahaanr@cuhk.edu.cn</a></p>
-  <p><strong>Links:</strong> <a href="https://orcid.org/0000-0002-7722-3515" target="_blank">ORCID</a> | <a href="https://scholar.google.com/citations?user=FfzQEJgAAAAJ&hl=en" target="_blank">Google Scholar</a></p>
+  <p><strong>Links:</strong> <a href="https://orcid.org/0000-0002-7722-3515" target="_blank">ORCID</a> | <a href="https://scholar.google.com/citations?user=FfzQEJgAAAAJ&hl=en" target="_blank">Google Scholar</a> | <a href="https://www.researchgate.net/profile/Ramalingam-Mahaan?ev=hdr_xprf" target="_blank">ResearchGate</a> | <a href="https://www.linkedin.com/in/mahaan-r-50b6a8216" target="_blank">LinkedIn</a></p>
 </div>
 
 <div class="section-title">Research Interests</div>
