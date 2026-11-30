@@ -1,36 +1,22 @@
 ---
-layout: archive
 title: "Publications"
+layout: single
 permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<style>
+  .pub-title { font-weight: bold; font-size: 1.1em; margin-bottom: 5px; }
+  .pub-authors { margin-bottom: 5px; }
+  .pub-journal { margin-bottom: 5px; }
+  .pub-link { margin-bottom: 20px; }
+</style>
 
-{% include base_path %}
+<div>
+  <div class="pub-title">Sulfur Oxidation State and Substituents Influenced Multifunctional Organic Luminophores in BTP Core for OLEDs: A Computational Study on RTP, TADF Emitter and Sensitizer</div>
+  <div class="pub-authors"><b>Mahaan R.</b>, John Bosco A.</div>
+  <div class="pub-journal"><i>J. Phys. Chem. A.</i> <b>2023</b>, 127 (50), 10570–10582</div>
+  <div class="pub-link"><a href="https://pubs.acs.org/doi/10.1021/acs.jpca.3c05259" target="_blank">View Publication</a></div>
+</div>
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<!-- Next publication will go here -->
