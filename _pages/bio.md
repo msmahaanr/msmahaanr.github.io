@@ -5,82 +5,134 @@ permalink: /about/
 author_profile: false
 ---
 
-<img src="/images/my-photo.jpeg" alt="Mahaan Ramalingam" style="float: right; width: 250px; margin-left: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+<style>
+  .info-card {
+    background: #f8f9fa;
+    border-left: 4px solid #0076df;
+    padding: 15px 20px;
+    margin-bottom: 25px;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  }
+  .info-card p { margin: 5px 0; font-size: 1.05em; }
+  .info-card a { color: #0076df; text-decoration: none; font-weight: 600; }
+  .info-card a:hover { text-decoration: underline; }
+  
+  .section-title {
+    color: #333;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 5px;
+    margin-top: 35px;
+    margin-bottom: 20px;
+    font-weight: bold;
+  }
+  
+  .timeline-item {
+    margin-bottom: 20px;
+    padding-left: 15px;
+    border-left: 3px solid #0076df;
+  }
+  .timeline-date { font-weight: bold; color: #0076df; font-size: 0.9em; }
+  .timeline-title { font-weight: bold; font-size: 1.1em; margin-top: 2px; }
+  .timeline-subtitle { font-style: italic; color: #555; margin-bottom: 5px; }
+  
+  .activity-item { margin-bottom: 12px; }
+  .activity-type { background: #0076df; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; font-weight: bold; margin-right: 5px; }
+</style>
 
-### Personal Information
+<div class="info-card">
+  <p><strong>Name:</strong> Ramalingam, Mahaan</p>
+  <p><strong>Born:</strong> 18 September 1998, Tamil Nadu, India</p>
+  <p><strong>Nationality:</strong> Indian</p>
+  <p><strong>Email:</strong> <a href="mailto:msmahaanr333@gmail.com">msmahaanr333@gmail.com</a> | <a href="mailto:mahaanr@cuhk.edu.cn">mahaanr@cuhk.edu.cn</a></p>
+  <p><strong>Links:</strong> <a href="https://orcid.org/0000-0002-7722-3515" target="_blank">ORCID</a> | <a href="https://scholar.google.com/citations?user=FfzQEJgAAAAJ&hl=en" target="_blank">Google Scholar</a></p>
+</div>
 
-<table style="width: 100%; border-collapse: collapse; margin-bottom: 20px;">
-  <tr>
-    <td style="padding: 5px; font-weight: bold; width: 35%;">Name</td>
-    <td style="padding: 5px;">Ramalingam, Mahaan</td>
-  </tr>
-  <tr>
-    <td style="padding: 5px; font-weight: bold;">Date & Place of Birth</td>
-    <td style="padding: 5px;">18 September 1998, Tamil Nadu, India</td>
-  </tr>
-  <tr>
-    <td style="padding: 5px; font-weight: bold;">Nationality</td>
-    <td style="padding: 5px;">Indian</td>
-  </tr>
-  <tr>
-    <td style="padding: 5px; font-weight: bold;">Email</td>
-    <td style="padding: 5px;">msmahaanr333@gmail.com<br>mahaanr@cuhk.edu.cn</td>
-  </tr>
-  <tr>
-    <td style="padding: 5px; font-weight: bold;">ORCID</td>
-    <td style="padding: 5px;"><a href="https://orcid.org/0000-0002-7722-3515" target="_blank">0000-0002-7722-3515</a></td>
-  </tr>
-  <tr>
-    <td style="padding: 5px; font-weight: bold;">Google Scholar</td>
-    <td style="padding: 5px;"><a href="https://scholar.google.com/citations?user=FfzQEJgAAAAJ&hl=en" target="_blank">Google Scholar Profile</a></td>
-  </tr>
-</table>
-
-### Research Interests
-
+<div class="section-title">Research Interests</div>
+<p style="text-align: justify; line-height: 1.6;">
 Computational chemistry, excited-state electronic structure, photochemistry, and the rational design of organic optoelectronic materials. Specific focus on thermally activated delayed fluorescence (TADF), multiple resonance (MR) emitters, inverted singlet-triplet (IST) emitter design, hot-exciton mechanisms, circularly polarized luminescence (CPL), and chirality induced spin selectivity (CISS) for next-generation optoelectronics.
+</p>
 
-### Research Experience
+<div class="section-title">Research Experience</div>
 
-**12.05.2025 – present | Postdoctoral Researcher**
-*Chinese University of Hong Kong, Shenzhen, China (Prof. Zhigang Shuai)*
-* Developing cost-effective computational protocols to design novel inverted singlet-triplet emitters; design of circularly polarized MR-TADF emitters with high dissymmetry factors.
+<div class="timeline-item">
+  <div class="timeline-date">12.05.2025 – Present</div>
+  <div class="timeline-title">Postdoctoral Researcher</div>
+  <div class="timeline-subtitle">Chinese University of Hong Kong, Shenzhen, China (Prof. Zhigang Shuai)</div>
+  <p>Developing cost-effective computational protocols to design novel inverted singlet-triplet emitters; design of circularly polarized MR-TADF emitters with high dissymmetry factors.</p>
+</div>
 
-**01.06.2021 – 10.01.2025 | PhD Student in Chemical Science**
-*SRM Institute of Science and Technology, Chennai, India (Prof. Aruljothy John Bosco)*
-* Employed DFT and QM/MM modeling to design multifunctional OLED materials, focusing on TADF, hot-exciton, and RTP emitters.
+<div class="timeline-item">
+  <div class="timeline-date">01.06.2021 – 10.01.2025</div>
+  <div class="timeline-title">PhD Student in Chemical Science</div>
+  <div class="timeline-subtitle">SRM Institute of Science and Technology, Chennai, India (Prof. Aruljothy John Bosco)</div>
+  <p>Employed DFT and QM/MM modeling to design multifunctional OLED materials, focusing on TADF, hot-exciton, and RTP emitters.</p>
+</div>
 
-### Education
+<div class="section-title">Education</div>
 
-**10.10.2025 | PhD in Chemical Science**
-*SRM Institute of Science and Technology, India*
-* Thesis: Computational design of multifunctional materials for OLEDs
-* Supervisor: Prof. Aruljothy John Bosco
+<div class="timeline-item">
+  <div class="timeline-date">10.10.2025</div>
+  <div class="timeline-title">PhD in Chemical Science</div>
+  <div class="timeline-subtitle">SRM Institute of Science and Technology, India</div>
+  <p><strong>Thesis:</strong> Computational design of multifunctional materials for OLEDs<br>
+  <strong>Supervisor:</strong> Prof. Aruljothy John Bosco</p>
+</div>
 
-**01.04.2021 | Master Degree in Chemistry**
-*Madras University, Tamil Nadu, India*
-* Thesis: Microplastic fibres in domestic effluents "A Pilot Study"
-* Professor: Prof. Venkataraman Sivasankar
+<div class="timeline-item">
+  <div class="timeline-date">01.04.2021</div>
+  <div class="timeline-title">Master Degree in Chemistry</div>
+  <div class="timeline-subtitle">Madras University, Tamil Nadu, India</div>
+  <p><strong>Thesis:</strong> Microplastic fibres in domestic effluents "A Pilot Study"<br>
+  <strong>Professor:</strong> Prof. Venkataraman Sivasankar</p>
+</div>
 
-**01.04.2019 | Bachelor Degree in Chemistry**
-*Madras University, Tamil Nadu, India*
-* Thesis: Investigation into the synthesis and characterisation of specific copolyesters
-* Professor: Prof. Viswanathan Jaisankar
+<div class="timeline-item">
+  <div class="timeline-date">01.04.2019</div>
+  <div class="timeline-title">Bachelor Degree in Chemistry</div>
+  <div class="timeline-subtitle">Madras University, Tamil Nadu, India</div>
+  <p><strong>Thesis:</strong> Investigation into the synthesis and characterisation of specific copolyesters<br>
+  <strong>Professor:</strong> Prof. Viswanathan Jaisankar</p>
+</div>
 
-### Dissemination Activities
+<div class="section-title">Dissemination Activities</div>
 
-**Invited Talk:** "Active Learning Accelerates Discovery of High-Performance Inverted Singlet-Triplet Emitters" at the 4th Asia-Europe Symposium on Chemistry and Materials, Skolkovo Institute of Science and Technology (Skoltech), Moscow, Nov 16–18, 2026.
+<div class="activity-item">
+  <span class="activity-type" style="background: #e63946;">Invited Talk</span> 
+  <strong>"Active Learning Accelerates Discovery of High-Performance Inverted Singlet-Triplet Emitters"</strong> at the 4th Asia-Europe Symposium on Chemistry and Materials, Skoltech, Moscow, Nov 16–18, 2026.
+</div>
 
-**Poster:** "Toward High Luminescence Dissymmetry Factor in Circularly Polarized MR-TADF Emitters via Multi-Strategy Optimization: A Computational Study" at the 15th China-Japan Joint Symposium on Conduction and Photoconduction in Organic Solids and Related Phenomenon, Soochow University, China, October 24 to 27, 2025.
+<div class="activity-item">
+  <span class="activity-type" style="background: #0076df;">Poster</span> 
+  <strong>"Toward High Luminescence Dissymmetry Factor in Circularly Polarized MR-TADF Emitters via Multi-Strategy Optimization: A Computational Study"</strong> at the 15th China-Japan Joint Symposium, Soochow University, China, Oct 24–27, 2025.
+</div>
 
-**Presentation:** "Combined DFT and QM/MM Modeling on Multifunctional TADF Sensitizers and Hot-Exciton Emitters via Carborane Triads for Blue Hyperfluorescent OLEDs" at ICETMS, Bharathidasan University, India, 05.03.2024.
+<div class="activity-item">
+  <span class="activity-type" style="background: #0076df;">Presentation</span> 
+  <strong>"Combined DFT and QM/MM Modeling on Multifunctional TADF Sensitizers and Hot-Exciton Emitters via Carborane Triads for Blue Hyperfluorescent OLEDs"</strong> at ICETMS, Bharathidasan University, India, 05.03.2024.
+</div>
 
-**Poster:** "Sulfur Oxidation State and Substituents Influenced Multifunctional Organic Luminophores in BTP Core for OLEDs: A Computational Study on RTP, TADF Emitter and Sensitizer" at ICAFM, Bharathidasan University, India, 03.10.2023-04.10.2023.
+<div class="activity-item">
+  <span class="activity-type" style="background: #0076df;">Poster</span> 
+  <strong>"Sulfur Oxidation State and Substituents Influenced Multifunctional Organic Luminophores in BTP Core for OLEDs: A Computational Study on RTP, TADF Emitter and Sensitizer"</strong> at ICAFM, Bharathidasan University, India, 03.10.2023–04.10.2023.
+</div>
 
-**Poster:** "Converting Conventional Host to TADF Sensitizer in Adamantane Core Via Donor and Acceptor Architectures for Blue Hyperfluorescent OLEDs: A Detailed Computational Study" at DPRC, SRM University of Science and Technology, India, 24.03.2022.
+<div class="activity-item">
+  <span class="activity-type" style="background: #0076df;">Poster</span> 
+  <strong>"Converting Conventional Host to TADF Sensitizer in Adamantane Core Via Donor and Acceptor Architectures for Blue Hyperfluorescent OLEDs"</strong> at DPRC, SRM University of Science and Technology, India, 24.03.2022.
+</div>
 
-**Poster:** "One Versus Two Boron Atoms: Theoretical Investigation of Boron Dimesityl-Based TADF Sensitizers for Blue Hyperfluorescent OLEDs" at ICRAMC, SRM University of Science and Technology, India, 17.02.2022-19.02.2022.
+<div class="activity-item">
+  <span class="activity-type" style="background: #0076df;">Poster</span> 
+  <strong>"One Versus Two Boron Atoms: Theoretical Investigation of Boron Dimesityl-Based TADF Sensitizers for Blue Hyperfluorescent OLEDs"</strong> at ICRAMC, SRM University of Science and Technology, India, 17.02.2022–19.02.2022.
+</div>
 
-**Participation:** "Silico Molecular Design and Engineering", Bharathiar University, India, 27.09.2023-29.09.2023.
+<div class="activity-item">
+  <span class="activity-type" style="background: #6c757d;">Participation</span> 
+  <strong>"Silico Molecular Design and Engineering"</strong>, Bharathiar University, India, 27.09.2023–29.09.2023.
+</div>
 
-**Participation:** Smart Materials and their Applications in Recent Technologies (SMART), Periyar University, India, 04.03.2020-05.03.2020.
+<div class="activity-item">
+  <span class="activity-type" style="background: #6c757d;">Participation</span> 
+  <strong>Smart Materials and their Applications in Recent Technologies (SMART)</strong>, Periyar University, India, 04.03.2020–05.03.2020.
+</div>
