@@ -1,6 +1,6 @@
 ---
 title: "About Me"
 layout: single
-permalink: /about me/
+permalink: /
 author_profile: true
 ---
