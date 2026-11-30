@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Ramalingam Mahaan"
   pronouns         : # example: "she/her"  
-  bio              : "Postdoctoral Researcher at CUHK-Shenzhen. Computational design of optoelectronic materials."
+  bio              : "Postdoctoral Researcher at CUHKSZ"
   location         : "Shenzhen, China"
   employer         : "The Chinese University of Hong Kong, Shenzhen (CUHKSZ)"
   uri              : # URL
@@ -41,7 +41,6 @@ author:
   orcid            : "https://orcid.org/0000-0002-7722-3515"
   semantic         : # URL
   ssrn             : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   researchgate     : # URL
   scopus           : # URL
   zotero           : # URL
@@ -51,13 +50,12 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "academicpages"
+  github           : "https://github.com/msmahaanr"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
