@@ -1,36 +1,40 @@
-{% assign locale = site.locale | slice: 0,2 %}
-{% assign author = site.author %}
-{% if author.avatar %}
+<style>
+  .author__name { font-size: 1.6em !important; }
+  .author__bio { font-size: 1.1em !important; }
+  .author__urls { font-size: 1.1em !important; }
+  .author__urls i { font-size: 1.3em !important; }
+</style>
+
+{% if site.author.avatar %}
   <div class="author__avatar">
-    <img src="{{ author.avatar | relative_url }}" alt="{{ author.name }}" style="width: 180px; height: 180px; object-fit: cover; border-radius: 50%; border: 4px solid #fff; box-shadow: 0 4px 10px rgba(0,0,0,0.1); margin-bottom: 15px;">
+    <img src="{{ site.author.avatar | relative_url }}" class="author__avatar" alt="{{ site.author.name }}">
   </div>
 {% endif %}
 
 <div class="author__content">
-  <h3 class="author__name" style="font-size: 1.8em; font-weight: bold; margin-top: 10px; margin-bottom: 5px; line-height: 1.2;">{{ author.name }}</h3>
-  {% if author.bio %}
-    <p class="author__bio" style="font-size: 1.15em; line-height: 1.4; color: #555;">{{ author.bio }}</p>
+  <h3 class="author__name">{{ site.author.name }}</h3>
+  {% if site.author.bio %}
+    <p class="author__bio">{{ site.author.bio }}</p>
   {% endif %}
 </div>
 
 <div class="author__urls-wrapper">
-  <ul class="author__urls social-icons" style="font-size: 1.2em; margin-top: 20px;">
-    
-    {% if author.googlescholar %}
-      <li style="margin-bottom: 10px;"><a href="{{ author.googlescholar }}" target="_blank" rel="noopener noreferrer" style="color: #333; text-decoration: none;"><i class="ai ai-google-scholar" aria-hidden="true" style="font-size: 1.3em; color: #4285f4; margin-right: 8px;"></i> Google Scholar</a></li>
+  <button class="btn btn--inverse">{{ site.data.ui-text[site.locale].follow_label | default: "Follow" }}</button>
+  <ul class="author__urls social-icons">
+    {% if site.author.googlescholar %}
+      <li><a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a></li>
     {% endif %}
     
-    {% if author.orcid %}
-      <li style="margin-bottom: 10px;"><a href="{{ author.orcid }}" target="_blank" rel="noopener noreferrer" style="color: #333; text-decoration: none;"><i class="ai ai-orcid" aria-hidden="true" style="font-size: 1.3em; color: #a6ce39; margin-right: 8px;"></i> ORCID</a></li>
+    {% if site.author.orcid %}
+      <li><a href="{{ site.author.orcid }}" target="_blank" rel="noopener noreferrer"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID</a></li>
     {% endif %}
     
-    {% if author.researchgate %}
-      <li style="margin-bottom: 10px;"><a href="{{ author.researchgate }}" target="_blank" rel="noopener noreferrer" style="color: #333; text-decoration: none;"><i class="ai ai-researchgate" aria-hidden="true" style="font-size: 1.3em; color: #00ccbb; margin-right: 8px;"></i> ResearchGate</a></li>
-    {% endif %}
-    
-    {% if author.linkedin %}
-      <li style="margin-bottom: 10px;"><a href="https://www.linkedin.com/in/{{ author.linkedin }}" target="_blank" rel="noopener noreferrer" style="color: #333; text-decoration: none;"><i class="fab fa-fw fa-linkedin" aria-hidden="true" style="font-size: 1.3em; color: #0077b5; margin-right: 8px;"></i> LinkedIn</a></li>
+    {% if site.author.researchgate %}
+      <li><a href="{{ site.author.researchgate }}" target="_blank" rel="noopener noreferrer"><i class="ai ai-researchgate" aria-hidden="true"></i> ResearchGate</a></li>
     {% endif %}
 
+    {% if site.author.linkedin %}
+      <li><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> LinkedIn</a></li>
+    {% endif %}
   </ul>
 </div>
