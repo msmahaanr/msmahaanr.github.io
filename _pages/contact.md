@@ -126,7 +126,6 @@ author_profile: false
     <p>Whether you are exploring novel functional materials, or developing ML-guided molecular design protocols, I am always open to discussing exciting science and potential collaborations.</p>
     <div class="contact-info">
       <a href="mailto:msmahaanr333@gmail.com">📧 msmahaanr333@gmail.com</a>
-      <a href="mailto:mahaanr@cuhk.edu.cn">📧 mahaanr@cuhk.edu.cn</a>
       <a href="https://www.linkedin.com/in/mahaan-r-50b6a8216" target="_blank">💼 LinkedIn</a>
     </div>
   </div>
