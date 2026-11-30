@@ -2,7 +2,7 @@
 title: "About Me"
 layout: single
 permalink: /about/
-author_profile: true
+author_profile: false
 ---
 
 <img src="/images/my-photo.jpeg" alt="Mahaan Ramalingam" style="float: right; width: 250px; margin-left: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
