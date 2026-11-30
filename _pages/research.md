@@ -80,7 +80,7 @@ author_profile: false
     <div class="research-content">
       <div class="research-title">1. Organic Emitter Design</div>
       <div class="research-desc">
-        Computational design and mechanistic investigation of multifunctional organic luminophores. This research focuses on understanding and tuning the fundamental photophysical mechanisms governing light emission, specifically Room-Temperature Phosphorescence (RTP), Thermally Activated Delayed Fluorescence (TADF), and Hot-Exciton pathways. We aim to rationally design efficient organic emitters and sensitizers by exploring how molecular architecture and electronic structure influence excited-state dynamics.
+        My research focuses on the computational design and mechanistic investigation of multifunctional organic luminophores. I aim to understand and tune the fundamental photophysical mechanisms governing light emission, specifically Room-Temperature Phosphorescence (RTP), Thermally Activated Delayed Fluorescence (TADF), and Hot-Exciton pathways. By exploring how molecular architecture and electronic structure influence excited-state dynamics, I rationally design efficient organic emitters and sensitizers.
       </div>
     </div>
   </div>
@@ -93,7 +93,7 @@ author_profile: false
     <div class="research-content">
       <div class="research-title">2. Inverted Singlet-Triplet (IST) Emitters</div>
       <div class="research-desc">
-        Design of novel anti-Hund emitters where the lowest triplet state lies energetically above the lowest singlet state (negative ΔEST). A major challenge in this field is the prohibitive computational cost of accurate excited-state calculations, which typically require wavefunction-based methods unsuitable for high-throughput screening. We specifically investigate cost-effective computational protocols and novel structural frameworks, such as non-alternant hydrocarbon derivatives, to efficiently discover materials that facilitate fast Reverse Intersystem Crossing (RISC) kinetics.
+        I design novel anti-Hund emitters where the lowest triplet state lies energetically above the lowest singlet state (negative ΔEST). A major challenge in this field is the prohibitive computational cost of accurate excited-state calculations, which typically require wavefunction-based methods unsuitable for high-throughput screening. I specifically investigate cost-effective computational protocols and novel structural frameworks, such as non-alternant hydrocarbon derivatives, to efficiently discover materials that facilitate fast Reverse Intersystem Crossing (RISC) kinetics.
       </div>
     </div>
   </div>
@@ -106,7 +106,7 @@ author_profile: false
     <div class="research-content">
       <div class="research-title">3. Organic CPL Emitters</div>
       <div class="research-desc">
-        Rational design of chiral organic materials for high-performance circularly polarized luminescence. This research focuses on maximizing the luminescence dissymmetry factor (g_lum) in MR-TADF systems via chiral perturbation. We also investigate the integration of Chirality-Induced Spin Selectivity (CISS) to understand and control spin-dependent charge transport and emission for advanced optoelectronic and spintronic applications.
+        My work involves the rational design of chiral organic materials for high-performance circularly polarized luminescence. I focus on maximizing the luminescence dissymmetry factor (g_lum) in MR-TADF systems via chiral perturbation. Additionally, I investigate the integration of Chirality-Induced Spin Selectivity (CISS) to understand and control spin-dependent charge transport and emission for advanced optoelectronic and spintronic applications.
       </div>
     </div>
   </div>
@@ -119,7 +119,7 @@ author_profile: false
     <div class="research-content">
       <div class="research-title">4. Machine Learning Guided Design</div>
       <div class="research-desc">
-        Data-driven discovery of high-performance optoelectronic materials. By integrating high-throughput quantum chemical calculations with machine learning models, this research accelerates the navigation of vast chemical spaces. We develop predictive workflows to efficiently screen and design novel molecules, bypassing traditional trial-and-error approaches and significantly speeding up the material discovery process.
+        I develop data-driven approaches for the discovery of high-performance optoelectronic materials. By integrating high-throughput quantum chemical calculations with machine learning models, my research accelerates the navigation of vast chemical spaces. I build predictive workflows to efficiently screen and design novel molecules, bypassing traditional trial-and-error approaches and significantly speeding up the material discovery process.
       </div>
     </div>
   </div>
