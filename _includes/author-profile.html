@@ -1,21 +1,19 @@
 {% assign author = site.author %}
-
-<!-- Forced Avatar Image -->
 {% if author.avatar %}
-  <div class="author__avatar" style="display: block !important; margin-bottom: 20px;">
-    <img src="{{ author.avatar | relative_url }}" alt="{{ author.name }}" style="width: 150px !important; height: 150px !important; border-radius: 50% !important; object-fit: cover !important; border: 3px solid #fff !important; box-shadow: 0 4px 8px rgba(0,0,0,0.1) !important; display: block !important;">
+  <div class="author__avatar">
+    <img src="{{ author.avatar | relative_url }}" alt="{{ author.name }}">
   </div>
 {% endif %}
 
 <div class="author__content">
-  <h3 class="author__name" style="font-size: 1.4em !important; margin-bottom: 5px;">{{ author.name }}</h3>
+  <h3 class="author__name">{{ author.name }}</h3>
   {% if author.bio %}
-    <p class="author__bio" style="font-size: 1em !important;">{{ author.bio }}</p>
+    <p class="author__bio">{{ author.bio }}</p>
   {% endif %}
 </div>
 
-<div class="author__urls-wrapper" style="margin-top: 20px;">
-  <ul class="author__urls social-icons" style="font-size: 1em !important;">
+<div class="author__urls-wrapper">
+  <ul class="author__urls social-icons">
     {% if author.googlescholar %}
       <li><a href="{{ author.googlescholar }}" target="_blank"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a></li>
     {% endif %}
