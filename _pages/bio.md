@@ -82,7 +82,7 @@ Computational chemistry, excited-state electronic structure, photochemistry, and
 <div class="timeline-item">
   <div class="timeline-date">01.04.2021</div>
   <div class="timeline-title">Master Degree in Chemistry</div>
-  <div class="timeline-subtitle">Madras University, Tamil Nadu, India</div>
+  <div class="timeline-subtitle">Pachaiyappas College, Tamil Nadu, India</div>
   <p><strong>Thesis:</strong> Microplastic fibres in domestic effluents "A Pilot Study"<br>
   <strong>Professor:</strong> Prof. Venkataraman Sivasankar</p>
 </div>
@@ -90,7 +90,7 @@ Computational chemistry, excited-state electronic structure, photochemistry, and
 <div class="timeline-item">
   <div class="timeline-date">01.04.2019</div>
   <div class="timeline-title">Bachelor Degree in Chemistry</div>
-  <div class="timeline-subtitle">Madras University, Tamil Nadu, India</div>
+  <div class="timeline-subtitle">Presidency College, Tamil Nadu, India</div>
   <p><strong>Thesis:</strong> Investigation into the synthesis and characterisation of specific copolyesters<br>
   <strong>Professor:</strong> Prof. Viswanathan Jaisankar</p>
 </div>
