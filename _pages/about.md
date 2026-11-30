@@ -7,39 +7,56 @@ author_profile: true
 
 <h2 style="color: #1a202c; font-weight: 800; margin-bottom: 20px;">Welcome to the Page</h2>
 
-<p style="font-size: 1.15em; line-height: 1.7; color: #4a5568; text-align: justify; margin-bottom: 30px;">
+<p style="font-size: 1.15em; line-height: 1.7; color: #4a5568; text-align: justify; margin-bottom: 40px;">
   <strong style="color: #0076df;">Bridging quantum mechanics and materials science</strong> to understand and design next-generation organic electronics and spintronics. Please explore the <a href="/research/" style="color: #0076df; text-decoration: none; border-bottom: 1px solid #0076df;">Research section</a> for detailed descriptions of the researches.
 </p>
 
-<!-- ROTATING PUBLICATION IMAGES (4-SECOND INTERVAL) -->
-<div style="width: 100%; height: 400px; background: #f8fafc; border-radius: 12px; overflow: hidden; margin-bottom: 40px; position: relative; border: 1px solid #e2e8f0; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+<!-- TERMINAL SECTION -->
+<div style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #e2e8f0; font-family: 'Courier New', Courier, monospace; padding: 25px; border-radius: 10px; margin-bottom: 40px; box-shadow: 0 10px 25px rgba(0,0,0,0.2);">
+  <div style="color: #94a3b8; font-size: 0.9em; margin-bottom: 15px; letter-spacing: 1px;">// EXECUTING COMPUTATIONAL WORKFLOW //</div>
+  <div style="font-size: 1.1em; margin-bottom: 8px;"><span style="color: #34d399;">></span> INITIALIZING EXCITED-STATE CALCULATIONS...</div>
+  <div style="font-size: 1.1em; margin-bottom: 8px;"><span style="color: #34d399;">></span> Methods: DFT | TD-DFT | QM/MM</div>
+  <div style="font-size: 1.1em; margin-bottom: 8px;"><span style="color: #34d399;">></span> Focus: TADF | IST | CPL | RTP</div>
+  <div style="font-size: 1.1em; color: #60a5fa; font-weight: bold;">> Status: Ready to explore photophysical mechanisms.</div>
+</div>
+
+<!-- ROTATING PUBLICATION IMAGES (4-SECOND INTERVAL) WITH CORRESPONDING CITATIONS -->
+<div style="width: 100%; height: 420px; background: #f8fafc; border-radius: 12px; overflow: hidden; margin-bottom: 40px; position: relative; border: 1px solid #e2e8f0; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
   
   <style>
-    .home-gallery-container {
-      position: relative;
-      width: 100%;
-      height: 300px;
+    .gallery-slide {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
-    }
-    .home-gallery-container img {
-      position: absolute;
-      width: 80%;
-      height: 85%;
-      object-fit: contain;
       opacity: 0;
-      animation: fadeGallery 28s infinite; /* 7 images * 4 seconds = 28s */
+      animation: fadeGallery 28s infinite; 
     }
     
-    /* Timing for 4 seconds per image */
-    .home-gallery-container img:nth-child(1) { animation-delay: 0s; }
-    .home-gallery-container img:nth-child(2) { animation-delay: 4s; }
-    .home-gallery-container img:nth-child(3) { animation-delay: 8s; }
-    .home-gallery-container img:nth-child(4) { animation-delay: 12s; }
-    .home-gallery-container img:nth-child(5) { animation-delay: 16s; }
-    .home-gallery-container img:nth-child(6) { animation-delay: 20s; }
-    .home-gallery-container img:nth-child(7) { animation-delay: 24s; }
+    .gallery-slide img {
+      width: 80%;
+      height: 70%;
+      object-fit: contain;
+      margin-bottom: 10px;
+    }
+    
+    .gallery-caption {
+      font-size: 0.95em;
+      color: #4a5568;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    /* Timing for 7 images at 4 seconds each = 28s total */
+    .gallery-slide:nth-child(1) { animation-delay: 0s; }
+    .gallery-slide:nth-child(2) { animation-delay: 4s; }
+    .gallery-slide:nth-child(3) { animation-delay: 8s; }
+    .gallery-slide:nth-child(4) { animation-delay: 12s; }
+    .gallery-slide:nth-child(5) { animation-delay: 16s; }
+    .gallery-slide:nth-child(6) { animation-delay: 20s; }
+    .gallery-slide:nth-child(7) { animation-delay: 24s; }
     
     @keyframes fadeGallery {
       0% { opacity: 0; }
@@ -48,39 +65,54 @@ author_profile: true
       14.2% { opacity: 0; }
       100% { opacity: 0; }
     }
-
-    .home-gallery-caption {
-      position: absolute;
-      bottom: 20px;
-      width: 100%;
-      text-align: center;
-      color: #4a5568;
-      font-size: 0.95em;
-      font-weight: 500;
-      z-index: 10;
-    }
   </style>
 
-  <div class="home-gallery-container">
+  <!-- Slide 1 -->
+  <div class="gallery-slide">
     <img src="/images/tso-dft.png" alt="Publication Graphic">
-    <img src="/images/toward.png" alt="Publication Graphic">
-    <img src="/images/msde.png" alt="Publication Graphic">
-    <img src="/images/combined.png" alt="Publication Graphic">
-    <img src="/images/bodipy.png" alt="Publication Graphic">
-    <img src="/images/converting.png" alt="Publication Graphic">
-    <img src="/images/btp-toc.png" alt="Publication Graphic">
+    <div class="gallery-caption"><i>The Journal of Physical Chemistry Letters</i> <b>2026</b>, 17 (22), 6233–6244.</div>
   </div>
   
-  <div class="home-gallery-caption">
-    <i>The Journal of Physical Chemistry C</i> <b>2026</b>, 130 (22), 7812–7825.
+  <!-- Slide 2 -->
+  <div class="gallery-slide">
+    <img src="/images/toward.png" alt="Publication Graphic">
+    <div class="gallery-caption"><i>The Journal of Physical Chemistry C</i> <b>2026</b>, 130 (22), 7812–7825.</div>
+  </div>
+  
+  <!-- Slide 3 -->
+  <div class="gallery-slide">
+    <img src="/images/msde.png" alt="Publication Graphic">
+    <div class="gallery-caption"><i>Molecular Systems Design & Engineering</i> <b>2025</b>, 10 (2), 102–114.</div>
+  </div>
+  
+  <!-- Slide 4 -->
+  <div class="gallery-slide">
+    <img src="/images/combined.png" alt="Publication Graphic">
+    <div class="gallery-caption"><i>The Journal of Physical Chemistry A</i> <b>2024</b>, 128 (13), 2611–2628.</div>
+  </div>
+  
+  <!-- Slide 5 -->
+  <div class="gallery-slide">
+    <img src="/images/bodipy.png" alt="Publication Graphic">
+    <div class="gallery-caption"><i>The Journal of Physical Chemistry C</i> <b>2024</b>, 128 (33), 14085–14099.</div>
+  </div>
+  
+  <!-- Slide 6 -->
+  <div class="gallery-slide">
+    <img src="/images/converting.png" alt="Publication Graphic">
+    <div class="gallery-caption"><i>ChemPhotoChem</i> <b>2024</b>, 8 (4).</div>
+  </div>
+  
+  <!-- Slide 7 -->
+  <div class="gallery-slide">
+    <img src="/images/btp-toc.png" alt="Publication Graphic">
+    <div class="gallery-caption"><i>The Journal of Physical Chemistry A</i> <b>2023</b>, 127 (50), 10570–10582.</div>
   </div>
 
 </div>
 
-<hr style="border: 0; border-top: 1px solid #eaeaea; margin: 40px 0;">
-
 <!-- LATEST NEWS -->
-<div style="background: #f8fafc; border-radius: 10px; padding: 25px; border-left: 4px solid #0076df; margin-bottom: 30px;">
+<div style="background: #f8fafc; border-radius: 10px; padding: 25px; border-left: 4px solid #0076df; margin-bottom: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
   <h3 style="margin-top: 0; color: #1a202c; font-size: 1.2em; margin-bottom: 15px;">📢 Latest News</h3>
   <ul style="list-style-type: none; padding-left: 0; line-height: 1.8; color: #4a5568; font-size: 0.95em; margin-bottom: 0;">
     <li style="margin-bottom: 10px;"><strong style="color: #0076df;">Nov 2026:</strong> Invited Speaker at the 4th Asia-Europe Symposium on Chemistry and Materials (Skoltech, Moscow).</li>
@@ -88,13 +120,15 @@ author_profile: true
   </ul>
 </div>
 
-<!-- BHARATHIYAR QUOTES - UNIFIED WITH QUOTE ICON -->
-<div style="background: #fffaf0; border-radius: 10px; padding: 30px; border-left: 4px solid #dd6b20; position: relative;">
+<!-- BHARATHIYAR QUOTES -->
+<div style="background: #fffaf0; border-radius: 10px; padding: 30px; border-left: 4px solid #dd6b20; position: relative; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
   
-  <!-- Large Quote Mark Icon -->
   <div style="position: absolute; top: 10px; left: 20px; font-size: 5em; color: #fbd38d; font-family: Georgia, serif; line-height: 1; opacity: 0.6;">“</div>
 
   <div style="text-align: center; position: relative; z-index: 2;">
+    
+    <div style="font-size: 2.5em; margin-bottom: 10px;">🪶</div>
+
     <h4 style="color: #dd6b20; margin-top: 0; font-size: 1.3em; margin-bottom: 25px; font-weight: bold;">Mahakavi Bharathiyar</h4>
     
     <p style="font-size: 1.05em; font-weight: bold; color: #2d3748; margin-bottom: 5px;">
