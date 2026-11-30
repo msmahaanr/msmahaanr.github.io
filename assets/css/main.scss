@@ -34,3 +34,10 @@
 .page__footer {
   display: none !important;
 }
+
+/* Make the avatar fill the circle completely */
+.author__avatar img {
+  padding: 0 !important;
+  border: none !important;
+  object-fit: cover !important;
+}
