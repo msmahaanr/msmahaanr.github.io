@@ -1,11 +1,13 @@
 main:
+  - title: "Home"
+    url: /
   - title: "About Me"
-    url: /about/
+    url: /
   - title: "Research"
-    url: /research/
+    url: /
   - title: "Publications"
-    url: /publications/
+    url: /
   - title: "Gallery"
-    url: /gallery/
+    url: /
   - title: "Contact"
-    url: /contact/
+    url: /
