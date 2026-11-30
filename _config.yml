@@ -27,8 +27,8 @@ author:
   name             : "Ramalingam Mahaan"
   pronouns         : # example: "she/her"  
   bio              : "Postdoctoral Researcher at CUHKSZ"
-  location         : "Shenzhen, China"
-  employer         : "The Chinese University of Hong Kong, Shenzhen (CUHKSZ)"
+  location         : ##
+  employer         : ##
   uri              : # URL
   email            : "msmahaanr333@gmail.com" 
 
