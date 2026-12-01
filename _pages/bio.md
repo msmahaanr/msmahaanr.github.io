@@ -74,7 +74,7 @@ Computational chemistry, excited-state electronic structure, photochemistry, and
 <div class="section-title">Education</div>
 
 <div class="timeline-item">
-  <div class="timeline-date">10.10.2025</div>
+  <div class="timeline-date">10.01.2025</div>
   <div class="timeline-title">PhD in Chemical Science</div>
   <div class="timeline-subtitle">SRM Institute of Science and Technology, India</div>
   <p><strong>Thesis:</strong> Computational design of multifunctional materials for OLEDs<br>
