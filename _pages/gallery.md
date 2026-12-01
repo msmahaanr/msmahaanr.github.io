@@ -198,3 +198,12 @@ author_profile: false
   <div style="flex: 1.4; padding-right: 30px;">
     <div class="pub-title" style="font-weight: bold; font-size: 1.1em; margin-bottom: 5px;">PhD Graduation at SRMIST</div>
     <div class="pub-journal" style="margin-bottom: 5px;"><b>January 10, 2025</b> · Chennai</div>
+  </div>
+  <div style="flex: 0 0 35%;">
+    <a href="/gallery-view.html?group=phd&index=0">
+      <img src="/images/Phd_10_2025.jpg" style="width: 100%; height: auto; border-radius: 5px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+    </a>
+  </div>
+</div>
+
+</div>
