@@ -5,56 +5,66 @@ permalink: /gallery/
 author_profile: false
 ---
 
+{% raw %}
 <style>
   /* Lightbox CSS */
   .lightbox-modal {
     display: none; 
     position: fixed; 
-    z-index: 9999; 
+    z-index: 99999; 
     left: 0; 
     top: 0; 
     width: 100%; 
     height: 100%; 
-    background-color: rgba(0,0,0,0.85); 
+    background-color: rgba(0,0,0,0.9); 
     align-items: center; 
     justify-content: center;
     flex-direction: column;
   }
   .lightbox-img {
-    max-width: 90%; 
-    max-height: 80vh; 
+    max-width: 95%; 
+    max-height: 85vh; 
     border-radius: 5px; 
-    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    object-fit: contain;
   }
   .lightbox-arrow {
     position: absolute; 
     top: 50%; 
     transform: translateY(-50%); 
-    background: rgba(255,255,255,0.2); 
+    background: rgba(255,255,255,0.15); 
     color: white; 
     border: none; 
-    font-size: 30px; 
-    padding: 15px 25px; 
+    font-size: 40px; 
+    padding: 10px 25px; 
     cursor: pointer; 
     border-radius: 5px;
     user-select: none;
-    transition: 0.2s;
+    transition: 0.3s;
   }
   .lightbox-arrow:hover {
-    background: rgba(255,255,255,0.4);
+    background: rgba(255,255,255,0.5);
   }
   .lightbox-prev { left: 20px; }
   .lightbox-next { right: 20px; }
+  
+  /* Clear (X) close button */
   .lightbox-close {
     position: absolute; 
     top: 20px; 
     right: 30px; 
     color: white; 
-    font-size: 40px; 
+    font-size: 45px; 
     cursor: pointer;
     background: none;
     border: none;
+    transition: 0.3s;
+    line-height: 1;
   }
+  .lightbox-close:hover {
+    color: #ff4d4d;
+  }
+
   .gallery-thumbs {
     display: flex; 
     flex-wrap: wrap; 
@@ -74,6 +84,15 @@ author_profile: false
     transform: scale(1.05);
   }
 </style>
+
+<!-- The Popup Lightbox -->
+<div id="lightboxModal" class="lightbox-modal" onclick="if(event.target === this) closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+  <button class="lightbox-arrow lightbox-prev" onclick="changeLightbox(-1, event)">&#10094;</button>
+  <img id="lightboxMainImg" class="lightbox-img" src="">
+  <button class="lightbox-arrow lightbox-next" onclick="changeLightbox(1, event)">&#10095;</button>
+</div>
+{% endraw %}
 
 <div class="full">
 
@@ -246,8 +265,8 @@ author_profile: false
 <!-- ================= PhD Graduation ================= -->
 <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 30px;">
   <div style="flex: 1.4; padding-right: 30px;">
-    <div class="pub-title" style="font-weight: bold; font-size: 1.1em; margin-bottom: 5px;">PhD Graduation</div>
-    <div class="pub-journal" style="margin-bottom: 5px;"><b>October 2025</b> · CUHK-Shenzhen</div>
+    <div class="pub-title" style="font-weight: bold; font-size: 1.1em; margin-bottom: 5px;">PhD Graduation at SRMIST</div>
+    <div class="pub-journal" style="margin-bottom: 5px;"><b>January 10, 2025</b> · Chennai</div>
   </div>
   <div style="flex: 0 0 35%;">
     <img src="/images/Phd_10_2025.jpg" style="width: 100%; height: auto; border-radius: 5px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); cursor: pointer;" onclick="openLightbox('phd', 0)">
@@ -256,16 +275,9 @@ author_profile: false
 
 </div>
 
-<!-- The Popup Lightbox -->
-<div id="lightboxModal" class="lightbox-modal">
-  <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
-  <button class="lightbox-arrow lightbox-prev" onclick="changeLightbox(-1)">&#10094;</button>
-  <img id="lightboxMainImg" class="lightbox-img" src="">
-  <button class="lightbox-arrow lightbox-next" onclick="changeLightbox(1)">&#10095;</button>
-</div>
-
+<!-- The JavaScript block (protected by Jekyll) -->
+{% raw %}
 <script>
-  // Define all image groups here
   var galleryData = {
     'moscowvisit': [
       '/images/Moscow Visit_1.jpg', '/images/Moscow Visit_2.jpg', '/images/Moscow Visit_3.jpg', 
@@ -328,15 +340,12 @@ author_profile: false
     document.getElementById('lightboxModal').style.display = 'none';
   }
 
-  function changeLightbox(direction) {
+  function changeLightbox(direction, event) {
+    if(event) event.stopPropagation(); // Prevents closing when clicking arrows
     currentIndex += direction;
     if (currentIndex >= currentGroup.length) currentIndex = 0;
     if (currentIndex < 0) currentIndex = currentGroup.length - 1;
     document.getElementById('lightboxMainImg').src = currentGroup[currentIndex];
   }
-
-  // Close lightbox if user clicks outside the image
-  document.getElementById('lightboxModal').addEventListener('click', function(e) {
-    if (e.target === this) closeLightbox();
-  });
 </script>
+{% endraw %}
