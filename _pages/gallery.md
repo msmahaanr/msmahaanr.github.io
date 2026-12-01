@@ -7,7 +7,7 @@ author_profile: false
 
 {% raw %}
 <style>
-  /* Lightbox CSS */
+  /* Popup Lightbox CSS */
   .lightbox-modal {
     display: none; 
     position: fixed; 
@@ -28,6 +28,7 @@ author_profile: false
     box-shadow: 0 4px 15px rgba(0,0,0,0.5);
     object-fit: contain;
   }
+  /* Previous & Next Arrows */
   .lightbox-arrow {
     position: absolute; 
     top: 50%; 
@@ -48,7 +49,7 @@ author_profile: false
   .lightbox-prev { left: 20px; }
   .lightbox-next { right: 20px; }
   
-  /* Clear (X) close button */
+  /* Close (X) button on top right */
   .lightbox-close {
     position: absolute; 
     top: 20px; 
@@ -60,11 +61,13 @@ author_profile: false
     border: none;
     transition: 0.3s;
     line-height: 1;
+    font-weight: bold;
   }
   .lightbox-close:hover {
     color: #ff4d4d;
   }
 
+  /* Thumbnails under the title */
   .gallery-thumbs {
     display: flex; 
     flex-wrap: wrap; 
@@ -85,7 +88,7 @@ author_profile: false
   }
 </style>
 
-<!-- The Popup Lightbox -->
+<!-- The Popup Lightbox (Hidden by default) -->
 <div id="lightboxModal" class="lightbox-modal" onclick="if(event.target === this) closeLightbox()">
   <button class="lightbox-close" onclick="closeLightbox()">✕</button>
   <button class="lightbox-arrow lightbox-prev" onclick="changeLightbox(-1, event)">&#10094;</button>
