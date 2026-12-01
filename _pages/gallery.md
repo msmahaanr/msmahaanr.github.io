@@ -43,10 +43,10 @@ author_profile: false
   .lightbox-prev { left: 20px; }
   .lightbox-next { right: 20px; }
   
-  /* X Close Button */
+  /* X Close Button - pushed down to avoid the top menu */
   .lightbox-close {
     position: absolute; 
-    top: 20px; 
+    top: 70px; 
     right: 30px; 
     color: white; 
     font-size: 50px; 
